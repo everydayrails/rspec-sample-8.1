@@ -70,3 +70,5 @@ gem "clearance", "~> 2.11"
 gem "commonmarker", "~> 2.7"
 
 gem "rspec-rails", "~> 8.0.4", groups: [:development, :test]
+
+gem "factory_bot_rails", "~> 6.5.1", groups: [:development, :test]
