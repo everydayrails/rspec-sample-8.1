@@ -72,3 +72,6 @@ gem "commonmarker", "~> 2.7"
 gem "rspec-rails", "~> 8.0.4", groups: [:development, :test]
 
 gem "factory_bot_rails", "~> 6.5.1", groups: [:development, :test]
+
+gem "vcr", "~> 6.3", groups: [:test]
+gem "webmock", "~> 3.25", groups: [:test]
