@@ -36,3 +36,6 @@
 
 # Ignore coverage output.
 /coverage/*
+
+# Ignore coverage output.
+/coverage/*
